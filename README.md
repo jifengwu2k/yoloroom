@@ -9,8 +9,7 @@ Photoshop/Lightroom-inspired interface.
 
 - **Ultralytics YOLO detection:** Loads a pretrained Ultralytics YOLO model and runs object detection on images provided
   at startup or opened later from the UI.
-- **Broad Qt binding support:** Works with `PyQt6`, `PySide6`, `PyQt5`, `PySide2`, `PyQt4`, and `PySide` via
-  `detect-qt-binding`.
+- **Broad Qt binding support:** Works with `PyQt6`, `PySide6`, `PyQt5`, `PySide2`, `PyQt4`, and `PySide`.
 - **Photo-Centric UI:**
     - **Bottom Thumbnail Strip** shows thumbnails of all loaded images for quick navigation.
     - **Central Display** shows the current image with detection annotations.
